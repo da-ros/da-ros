@@ -33,9 +33,9 @@ My work sits at the intersection of:
 
 ## Featured systems
 
-| Project | What it proves | Stack |
+| Project | What it proves | Technologies & Capabilities |
 |---|---|---|
-| [**WeSlim**](https://weslim.ai) | Live AI-powered weight-loss product with multimodal meal analysis and personalized coaching | Swift, LangGraph, Claude, FastAPI, PostgreSQL |
+| [**WeSlim**](https://weslim.ai) | Live AI-powered weight-loss product with multimodal meal analysis and personalized coaching | Multimodal AI, Agentic Workflows, LLM Orchestration, Native iOS, Cloud Infrastructure |
 | [**Encefalus (llm-brain)**](https://github.com/da-ros/llm-brain) | AI-augmented personal memory system with retrieval, knowledge ingestion and personalized LLM fine-tuning | RAG, LoRA, Python, ChromaDB, MongoDB, Kafka |
 | [**TrustIngest**](https://github.com/da-ros/trust-ingest) | Quality-aware web ingestion pipeline for downstream search and RAG systems | Python, Web Crawling, Content Extraction, Deduplication |
 | [**AilaBank**](https://github.com/da-ros/AilaBank) | Voice-first agentic fintech using stablecoins, Circle, Arc, and transaction orchestration | OpenAI, Cloudflare STT, ElevenLabs, Circle, Arc, Solidity, Supabase, Redis |
